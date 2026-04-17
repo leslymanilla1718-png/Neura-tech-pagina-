@@ -1,0 +1,188 @@
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background-color: #281b74;
+    color: white;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-img {
+    height: 40px;
+    width: auto;
+    object-fit: contain;
+}
+
+.logo a {
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-decoration: none;
+    color: white;
+}
+
+.nav-menu ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: white;
+    transition: color 0.3s;
+}
+
+.nav-menu a:hover {
+    color: #00bcd4;
+}
+
+main {
+    max-width: 1200px;
+    /* Centra el contenido en pantallas grandes */
+    margin: 40px auto;
+    /* Da espacio respecto al header */
+    padding: 0 20px;
+    line-height: 1.6;
+    /* Mejora la lectura del texto */
+}
+
+.hero {
+    text-align: center;
+    padding: 20px;
+    background-color: #f4f4f4;
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+
+.hero-carousel {
+    position: relative;
+    width: 100%;
+    max-width: 100%;
+    height: 320px;
+    border-radius: 16px;
+    overflow: hidden;
+    margin: 0 auto 25px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.hero-carousel .slide {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    animation: slideAnimation 25s infinite;
+}
+
+.hero-carousel .slide-1 {
+    background-image: url(https://tse2.mm.bing.net/th/id/OIP.UZjN2DupsgZoY5hF69q01AHaHa?rs=1&pid=ImgDetMain&o=7&rm=3);
+}
+
+.hero-carousel .slide-2 {
+    background-image: url(https://th.bing.com/th/id/OIP.7VJObnIVe_DaaE2NEviiEgHaEK?w=324&h=182&c=7&r=0&o=7&pid=1.7&rm=3);
+    animation-delay: 5s;
+}
+
+.hero-carousel .slide-3 {
+    background-image: url(https://tse1.mm.bing.net/th/id/OIP.783OZ6igLkrlYHoPveqIZwHaHa?rs=1&pid=ImgDetMain&o=7&rm=3);
+    animation-delay: 10s;
+}
+
+.hero-carousel .slide-4 {
+    background-image: url(https://img.freepik.com/premium-photo/digital-device-mockup_1108314-379736.jpg);
+    animation-delay: 15s;
+}
+
+.hero-carousel .slide-5 {
+    background-image: url(https://static.vecteezy.com/system/resources/previews/032/947/517/non_2x/tablet-with-smartphone-devices-tech-free-photo.jpg);
+    animation-delay: 20s;
+}
+
+@keyframes slideAnimation {
+
+    0%,
+    16%,
+    100% {
+        opacity: 0;
+        transform: scale(1.05);
+    }
+
+    18%,
+    82% {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+    84%,
+    98% {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+}
+
+.articles {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.main-footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+    border-top: 1px solid #ddd;
+    color: #777;
+}
+
+.image-gallery {
+    display: grid;
+    /* Crea 3 columnas iguales, pero en móvil se pone 1 sola */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    /* Espacio entre las fotos */
+    margin-top: 30px;
+}
+
+.gallery-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(70, 37, 37, 0.1);
+    background: #fff;
+    transition: transform 0.3s ease;
+}
+
+.gallery-item:hover {
+    transform: translateY(-5px);
+    /* Efecto de levante al pasar el mouse */
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    /* Evita que la imagen se deforme */
+    display: block;
+}
+
+.image-info {
+    padding: 15px;
+}
+
+.image-info h3 {
+    margin: 0 0 10px;
+    font-size: 1.1rem;
+    color: #333;
+}
+
+.image-info p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #666;
+}
